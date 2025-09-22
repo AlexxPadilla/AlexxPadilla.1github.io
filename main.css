@@ -1,0 +1,90 @@
+/* Área del árbol */
+#contenido_arbol{
+  position: relative;
+  width: 100%;
+  height: 340px;             
+  border: 2px solid #00ff88;   /* verde neón */
+  overflow: hidden;           
+  box-sizing: border-box;
+  background: linear-gradient(135deg, #062d1f, #034d28); /* degradado verde oscuro */
+}
+
+/* Título personalizado */
+#titulo {
+    color: #39ff14;  /* verde fosforescente */
+    font-weight: bold;
+    text-shadow: 0px 0px 6px #00ff88;
+}
+
+#lbl_expresion {
+    color: #00e676;  /* verde brillante */
+    font-weight: bold;
+    text-shadow: 0px 0px 5px #00ff99;
+}
+
+/* Nodos un poco más pequeños */
+#contenido_arbol span.btn{
+  width: 26px;
+  height: 26px;
+  line-height: 26px;
+  font-size: 12px;
+  padding: 0;
+}
+
+/* sombra suave a los nodos */
+#contenido_arbol .btn{
+  box-shadow: 0 2px 8px rgba(0,255,128,.6);
+}
+
+#svg_arbol {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* Nodos */
+.nodo {
+    position: absolute;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #111;
+    font-weight: 700;
+    z-index: 1;
+    box-shadow: 0 0 12px rgba(0,255,128,.8);
+    border: 2px solid #00ff99;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nodo:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 16px #39ff14;
+}
+
+/* hojas (números) */
+.nodo.leaf {
+    background: #00ff88;  /* verde brillante */
+    color: #000;
+}
+
+/* operadores (+ - * /) */
+.nodo.op {
+    background: #39ff14; /* verde neón */
+    color: #000;
+}
+
+/* Fondo general */
+body {
+    background: linear-gradient(135deg, #001a0d, #003d1f); /* tonos verdes oscuros */
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    color: #e0ffe0;
+}

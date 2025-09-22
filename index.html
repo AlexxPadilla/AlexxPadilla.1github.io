@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Árbol de expresión</title>
+    
+    <link rel="stylesheet" href="./public/css/b5/bootstrap.css">
+    <link rel="stylesheet" href="./public/css/font_awesome/all.css">
+
+    <link rel="stylesheet" href="./main.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet">
+<script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/all.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/leader-line-new/leader-line.min.js"></script>
+
+</head>
+
+<body>
+    <div class="container">
+        <div class="row justify-content-around">
+            <div class="col-mt-4 text-center">
+                <h1 class="text" id="titulo">Árbol de expresiones</h1>
+                <hr>
+            </div>
+            <div class="col-md-4">
+                <label class="mt-2" for="expresion" id="lbl_expresion">Ingrese una operación matemática simple</label>
+                <input type="text" class="form-control mt-2" id="expresion">
+                <button id="btn_generar" class="btn btn-primary w-100 mt-2">Generar árbol</button>
+            </div>
+            <div class="col-4">
+                <div id="contenido_arbol" class="row justify-content-around border border-primary"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ✅ main.js está en la raíz -->
+    <script src="./main.js"></script>
+</body>
+
+</html>
